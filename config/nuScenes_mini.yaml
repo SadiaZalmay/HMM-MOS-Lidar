@@ -1,0 +1,20 @@
+---
+# nuScenes mini KITTI-style dataset config for HMM-MOS
+scanPath: ../datasets/nuscenes_mini/scans
+posePath: ../datasets/nuscenes_mini/poses.txt
+minRange: 0.5
+maxRange: 50
+outputFile: true
+scanNumsToPrint: []
+outputFileName: ../results/nuscenes_mini_output.txt
+outputLabels: false
+outputLabelFolder: ../results/nuscenes_mini_labels
+
+# Configuration parameters
+voxelSize: 0.25
+occupancySigma: 0.25
+beliefThreshold: 0.99
+convSize: 5
+localWindowSize: 3
+globalWindowSize: 300
+minOtsu: 3
